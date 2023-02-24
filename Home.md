@@ -3,7 +3,13 @@ Initially designed for the new SunSynk Logger
 
 This is something I have been working on for a while based on my own work with some information gathered from others on [Power Forum](www.powerforum.co.za) and probing what is available. I have spent the last few days cleaning things up so that they can be easily imported into new environments 
 
-There is a node red flow and a set of templates provided. Most plant/inverter information is available as a few main sensors with a lot of attributes on each Files etc are available on: Home · gdwaterworth/Home-Assistant---SunSynk-Logger Wiki · GitHub I have a seperate set of flows for updating the Sunsynk Settings, but will look at making those available when they have been cleaned up. I have mainly been using those to ensure I always have battery soc available etc with the huge load shedding we have.
+There are 2 node red flows and a set of templates provided. 
+Most plant/inverter information is available as a few main sensors with a lot of attributes on each.
+Files etc are available on [Githib Repository for the E-Linter Logger - SunSynk](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk) 
+
+I have a seperate set of flows for updating the Sunsynk Settings to cater for load shedding in South Africa
+I have mainly been using those to ensure I always have battery soc available etc with the huge load shedding we have.
+**THESE ARE NOT NOOB FRIENDLY AND ARE MEANT FOR REFERENCE ONLY**
 
 The current SunSynk Dongle is currently rebranded from e-linter.com. http://e-linter.com/smart-energy/magpie
 
