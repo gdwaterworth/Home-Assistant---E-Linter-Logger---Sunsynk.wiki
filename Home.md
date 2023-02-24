@@ -15,16 +15,3 @@ The current SunSynk Dongle is currently rebranded from e-linter.com. http://e-li
 
 The quickest way to check would be to try login to https://pv.inteless.com/ and see if you can login to there. It may be you are actually using a rebranded dongle. If so then this set of flows should get your invertor stats.
 
-Currently you will need
-
-    Node Red for home assistant Additional palette : node-red-contrib-hass
-
-Installation : a. Add the sensors templates (Templates.txt) into your configuration.yaml
-
-b. Import the Node-Red Flows (SunSynk Gather.json) into Node Red
-
-c. Configure the node-red-contrib-hass addon
-
-Documentation : Documentation for that addon is here : https://flows.nodered.org/node/node-red-contrib-hass
-
-Information of getting a long lived token is here : https://community.home-assistant.io/t/how-to-get-long-lived-access-token/162159
