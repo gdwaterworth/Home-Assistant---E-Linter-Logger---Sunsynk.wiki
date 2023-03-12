@@ -1,45 +1,86 @@
 # Current Known Permission Codes 
 ` application.center(293) -  smart.light(298) -  smart.light.view(307)`
+
  `application.center(293) -  smart.light(298) -  smart.light.bind(299)`
+
  `application.center(293) -  smart.light(298) -  smart.light.unbind(300)`
+
  `application.center(293) -  smart.light(298) -  smart.light.setting(301)`
+
  `station.view(46) -  station.view(48) -  station.share.view(218)`
+
  `station.view(46) -  station.view(48) -  station.transfer(173)`
+
  `station.view(46) -  station.view(48) -  station.gateway.add(119)`
+
  `station.view(46) -  station.view(48) -  station.list.view(174)`
+
  `station.view(46) -  station.view(48) -  station.edit(111)`
+
  `station.view(46) -  station.view(48) -  station.delete(112)`
+
  `station.view(46) -  station.view(48) -  station.share.edit(113)`
+
  `station.view(46) -  station.view(48) -  station.generation.download(115)`
+
  `station.view(46) -  station.view(48) -  station.overview(116)`
+
  `station.view(46) -  station.view(48) -  station.overview.device(117)`
+
  `station.view(46) -  station.view(48) -  station.overview.event(118)`
+
  `station.view(46) -  station.view(48) -  station.create(47)`
+
  `equip.view(49) -  gateway.view(55) -  gateway.unbind(70)`
+
  `equip.view(49) -  gateway.view(55) -  gateway.list.view(175)`
+
  `equip.view(49) -  inverter.view(50) -  inverter.setting.name(73)`
+
  `equip.view(49) -  inverter.view(50) -  inverter.setting(76)`
+
  `equip.view(49) -  inverter.view(50) -  inverter.delete(104)`
+
  `equip.view(49) -  inverter.view(50) -  inverter.list.view(176)`
+
  `equip.view(49) -  event.view(57) -  event.download(78)`
+
  `equip.view(49) -  event.view(57) -  event.list.view(177)`
+
  `intelligence(294) -  smart.rule(295) -  smart.rule.view(302)`
+
  `intelligence(294) -  smart.rule(295) -  smart.rule.add(303)`
+
  `intelligence(294) -  smart.rule(295) -  smart.rule.edit(304)`
+
  `intelligence(294) -  smart.rule(295) -  smart.rule.enable(305)`
+
  `intelligence(294) -  smart.rule(295) -  smart.rule.delete(306)`
+
  `data.report.management(56) -  workdata.view(157) -  workdata.download(84)`
+
  `data.report.management(56) -  workdata.view(157) -  work.data.list.view(183)`
+
  `company.management(63) -  company.user(64) -  company.user.add(85)`
+
  `company.management(63) -  company.user(64) -  company.user.delete(86)`
+
  `company.management(63) -  company.user(64) -  company.user.edit(87)`
+
  `company.management(63) -  company.user(64) -  company.user.view(125)`
+
  `company.management(63) -  company.user(64) -  company.user.list.view(180)`
+
  `company.management(63) -  company.info(88) -  company.info.view(126)`
+
  `company.management(63) -  company.info(88) -  company.info.edit(89)`
+
  `company.management(63) -  company.role.list.view(65) -  company.role.add(90)`
+
  `company.management(63) -  company.role.list.view(65) -  company.role.view(91)`
+
  `company.management(63) -  company.role.list.view(65) -  company.role.edit(92)`
+
  `company.management(63) -  company.role.list.view(65) -  company.role.delete(93)`
 
 # How is This used 
