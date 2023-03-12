@@ -92,7 +92,7 @@ With the data as follows:
 
 # How you can help me gather more data
 
-In the code there is a flow : 
+In the code there is a flow : https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/main/Gather%20Files/Sunsynk%20Debug%20Info%20Gathering.json
 
 Import this flow and click on 
 ![image](https://user-images.githubusercontent.com/87119523/224526975-98fd1562-8f73-4e67-b1bd-40569130c12f.png)
