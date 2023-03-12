@@ -41,3 +41,25 @@
  company.management(63) -  company.role.list.view(65) -  company.role.view(91)
  company.management(63) -  company.role.list.view(65) -  company.role.edit(92)
  company.management(63) -  company.role.list.view(65) -  company.role.delete(93)
+
+# How is This used 
+POST /api/v1/company/role
+
+With the data as follows: 
+
+{"name":"Admin","remark":"","type":1,"perms":[293,298,307,299,300,301,46,48,218,173,119,174,111,112,113,115,116,117,118,47,49,55,70,175,50,73,76,104,176,57,78,177,294,295,302,303,304,305,306,56,157,84,183,63,64,85,86,87,125,180,88,126,89,65,90,91,92,93]}
+
+# How you can help me gather more data
+
+In the code there is a flow : 
+
+Import this flow and click on 
+![image](https://user-images.githubusercontent.com/87119523/224526975-98fd1562-8f73-4e67-b1bd-40569130c12f.png)
+
+This will populate a sensor called : sensor.sunsynk_debug_permissions
+
+Double click into this sensor and copy and past all of the attributes into a mail to me at sunsynkdebug@complex.za.net
+
+![image](https://user-images.githubusercontent.com/87119523/224527047-248fdf65-19be-4417-ab2d-66b7330965e2.png)
+
+
