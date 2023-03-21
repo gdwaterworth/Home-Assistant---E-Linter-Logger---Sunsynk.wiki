@@ -7,7 +7,7 @@ Currently you will need
 
 Installation : 
 
-a. Add the sensors templates (Templates.txt) into your configuration.yaml
+a. Add the sensors templates (Templates.txt) for your region into your configuration.yaml
 
 b. Import the Node-Red Flows (SunSynk Gather.json) into Node Red
 
