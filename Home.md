@@ -22,6 +22,6 @@ Sunsynk is busy implementing a new region in the UK which is called Region 2. Th
 The quickest way to check would be to try login to https://pv.inteless.com/ and see if you can login to there. It may be you are actually using a rebranded dongle. If so then this set of flows should get your invertor stats.
 
 
-## Region 2
+## Region 2   ( THESE FLOWS HAVE NOT BEEN TESTED YET , DO NOT USE )
 The quickest way to check would be to try login to https://sunsynk.net/ select region 2 and see if you can login to there.
 ![image](https://user-images.githubusercontent.com/87119523/226724983-d8ebdda5-a65b-42bb-b09a-a35daa9748f7.png)
