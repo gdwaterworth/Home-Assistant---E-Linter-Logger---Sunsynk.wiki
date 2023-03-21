@@ -13,5 +13,15 @@ I have mainly been using those to ensure I always have battery soc available etc
 
 The current SunSynk Dongle is currently rebranded from e-linter.com. http://e-linter.com/smart-energy/magpie
 
+
+# Region 1 vs Regions 2
+
+Sunsynk is busy implementing a new region in the UK which is called Region 2. There is a slightly different login mechanism so the flows have to be seperated 
+
+## Region 1
 The quickest way to check would be to try login to https://pv.inteless.com/ and see if you can login to there. It may be you are actually using a rebranded dongle. If so then this set of flows should get your invertor stats.
 
+
+## Region 2
+The quickest way to check would be to try login to https://sunsynk.net/ select region 2 and see if you can login to there.
+![image](https://user-images.githubusercontent.com/87119523/226724983-d8ebdda5-a65b-42bb-b09a-a35daa9748f7.png)
