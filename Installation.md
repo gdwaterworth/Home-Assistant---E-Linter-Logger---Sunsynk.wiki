@@ -28,7 +28,8 @@ This is an invalid token in the additional palette loaded in node red
 Follow the instructions here to get one : https://community.home-assistant.io/t/how-to-get-long-lived-access-token/162159
 
 To apply it open one of these:
-![image](https://user-images.githubusercontent.com/87119523/218645683-1021e79e-fbae-4ba9-a634-8d5f1d72dd28.png)
+![image](https://user-images.githubusercontent.com/87119523/226719649-48721907-2418-44a2-bfe3-0da1f7c50ffd.png)
+
 
 Click on 
 
