@@ -26,7 +26,6 @@ Added to configuration.yaml
        - sensor.sunsynk_battery
        - sensor.sunsynk_input
        - sensor.sunsynk_output
-       - sensor.sunsynk_pv
        - sensor.sunsynk_load
        - sensor.sunsynk_flow
        - sensor.sunsynk_grid
