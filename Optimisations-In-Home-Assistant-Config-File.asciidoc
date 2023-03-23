@@ -7,7 +7,7 @@ Very useful for entities where it is not required.
 Added to configuration.yaml
 
  recorder:
-   purge_keep_days: 10
+   purge_keep_days: 2
    exclude:
      domains:
        - automation
