@@ -1,5 +1,8 @@
 # Optimisations In Home Assistant Config File 
 
+This configuration excludes the entities from collecting historical data.
+Very useful for entities where it is not required.
+
 ## Limit Historical Data Recording For Entities
 Added to configuration.yaml
 
@@ -32,6 +35,12 @@ Added to configuration.yaml
        - sensor.sunsynk_invertor_list
        - sensor.sunsynk_plant_list
        - sensor.sunsynk_settings
+       - sensor.sunsynk_temp_data
      event_types:
        - call_service # Don't record service calls
        
+
+## Force Data Collection 
+Go To Developer Tools -> Services -> Call Recorder: Purge with repack and apply filters enabled 
+
+![image](https://user-images.githubusercontent.com/87119523/227111496-9bb4f88c-502e-4155-afad-e35bb1ebf51a.png)
