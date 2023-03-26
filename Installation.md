@@ -19,6 +19,8 @@ Information of getting a long lived token is here : https://community.home-assis
 
 # Errors Seen When Implementing 
 
+## 401 - Sensors not Updating
+
 In the debug window there are messages with an error code 401. 
 
 ![image](https://user-images.githubusercontent.com/87119523/218646245-75114dea-4fdc-4578-b3d0-dce25908312c.png)
@@ -44,4 +46,9 @@ and deploy
 ![image](https://user-images.githubusercontent.com/87119523/218646037-307de739-a71c-4872-92a7-c888c021cfe4.png)
 
 
+## Checking if Node Red is Connecting to Home Assistant
+
+![image](https://user-images.githubusercontent.com/87119523/227758400-a28792a7-36f6-4b89-afbb-30680fb6e9f3.png)
+
+Click on the small arrow. Then click on "context data" option then click on refresh on global context
 
