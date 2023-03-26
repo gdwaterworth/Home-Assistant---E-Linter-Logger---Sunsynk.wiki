@@ -52,3 +52,7 @@ and deploy
 
 Click on the small arrow. Then click on "context data" option then click on refresh on global context
 
+![image](https://user-images.githubusercontent.com/87119523/227758548-3dfc396b-130b-4196-a684-ed1cc0cc3c9d.png)
+
+You should see the homeassistant.homeAssistant in the global context
+If this is not there then then either there is a non default name ( In which case there is a change to be made ) or node red is not successfully connected to Home Assistant and seeing sensor data
