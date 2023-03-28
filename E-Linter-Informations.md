@@ -1,4 +1,5 @@
 # Current Known Permission Codes 
+
 ` application.center(293) -  smart.light(298) -  smart.light.view(307)`
 
  `application.center(293) -  smart.light(298) -  smart.light.bind(299)`
