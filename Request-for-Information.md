@@ -6,6 +6,7 @@ I am looking for some information from those who have a
 * generator connected (AUX) 
 * use AUX as a supply to a seperate board
 * have more than 1 inverter in a plant 
+* Use essential and non essential 
 
 If you could I would like you to send me the information in some of your sensors so I can work on the above scenarios
 
