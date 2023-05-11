@@ -1,9 +1,12 @@
 At the moment there is a hard limit to get the 1st 10 Inverters/plants.
 If need be I can up the cap fairly easily. 
 
-There are 3 sensors used to control the index value :
+There are 3 sensors used to control the index value
+
 The plant index is to select the correct plant 
+
 The Invertor 1 & 2 index is to select the correct invertors 
+
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/df1de2fd-858b-4bbd-940e-88087d699efe)
 
