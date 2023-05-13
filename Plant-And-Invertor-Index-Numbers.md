@@ -1,9 +1,11 @@
 At the moment there is a hard limit to get the 1st 10 Inverters/plants.
 If need be I can up the cap fairly easily. 
 
-There is a sensor to control which invertor list method to use 
-Method 0 should be fine for most people. 
-Method 1 can be used for people with invertors in different plants 
+There is a sensor to control which invertor list method to use
+
+Method 0 Should be fine for most people. 
+
+Method 1 Can be used for people with invertors in different plants. This may not work depending on permissions granted in the App
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/0b5449f3-3090-47c3-914f-7b43815e4948)
 
