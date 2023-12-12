@@ -1,0 +1,12 @@
+# Optimisations In Home Assistant Config File to be added to configuration.yaml
+
+This configuration excludes the entities from collecting historical data.
+Very useful for entities where it is not required.
+
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.0/Template%20-%20Recorder%20defaults.txt
+      
+
+## Force Data Collection 
+Go To Developer Tools -> Services -> Call Recorder: Purge with repack and apply filters enabled 
+
+![image](https://user-images.githubusercontent.com/87119523/227111496-9bb4f88c-502e-4155-afad-e35bb1ebf51a.png)
