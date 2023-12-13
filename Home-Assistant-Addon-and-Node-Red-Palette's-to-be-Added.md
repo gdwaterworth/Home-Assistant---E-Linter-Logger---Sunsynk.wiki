@@ -40,6 +40,10 @@ https://github.com/zachowj/hass-node-red
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/41815ad5-d8cb-4d6d-8e50-ba50c859ed30)
 
+After it is downloaded , install the integration 
+
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/004233ef-7061-41b9-abe9-63a3dfa6e181)
+
 
 # Node Red
 * Palette
