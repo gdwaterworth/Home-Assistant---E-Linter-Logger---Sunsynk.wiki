@@ -34,7 +34,9 @@ Add Integration
 
 # Integrations
 
-1. Node-Red Companion
+## 1. Node-Red Companion
+
+https://github.com/zachowj/hass-node-red
 
 # Node Red
 * Palette
