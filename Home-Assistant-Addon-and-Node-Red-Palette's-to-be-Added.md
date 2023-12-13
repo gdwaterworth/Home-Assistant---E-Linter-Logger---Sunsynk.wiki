@@ -1,11 +1,11 @@
 # Home Assistant
-* Addons (Make sure they are started and have start on boot enabled)
+## * Addons (Make sure they are started and have start on boot enabled)
 
-**1. File editor**
+### 1. File editor
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
 
-**2. Advanced SSH and Web Terminal**
+### 2. Advanced SSH and Web Terminal
 
 Make sure you disable protection as per second image
 
@@ -13,7 +13,7 @@ Make sure you disable protection as per second image
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/27a49932-8e10-43af-a5de-5c4af9836ace)
 
 
-**3. Node-RED**
+### 3. Node-RED
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
 
