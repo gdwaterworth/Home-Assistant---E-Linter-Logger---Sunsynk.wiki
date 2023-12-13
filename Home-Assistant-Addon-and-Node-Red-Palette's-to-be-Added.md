@@ -27,6 +27,10 @@ https://github.com/hacs/get
 
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/f4064af4-7759-479e-9645-9c861c559367)
 
+Add Integration
+
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/5f9c98fb-1392-422f-a088-1784e11c0f5b)
+
 
 # Integrations
 
