@@ -19,9 +19,12 @@
 Configure and setup HACS as per 
 
 https://hacs.xyz/
+
 https://github.com/hacs/get
 
-* Integrations
+
+# Integrations
+
 1. Node-Red Companion
 
 # Node Red
