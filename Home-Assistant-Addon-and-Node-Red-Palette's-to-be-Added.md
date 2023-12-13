@@ -2,11 +2,11 @@
 * Addons (Make sure they are started and have start on boot enabled)
 1. File editor
 
-![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
+    ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
 
 2. Node-RED
 
-![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
+   ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
 
 
 * Integrations
