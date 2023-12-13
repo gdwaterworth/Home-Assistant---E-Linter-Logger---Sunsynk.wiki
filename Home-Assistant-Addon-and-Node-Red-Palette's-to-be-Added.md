@@ -14,6 +14,12 @@
 
    ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
 
+# HACS
+
+Configure and setup HACS as per 
+
+https://hacs.xyz/
+https://github.com/hacs/get
 
 * Integrations
 1. Node-Red Companion
