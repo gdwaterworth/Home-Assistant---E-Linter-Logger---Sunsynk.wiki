@@ -1,7 +1,9 @@
 # Home Assistant
 * Addons (Make sure they are started and have start on boot enabled)
 1. File editor
+
 ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
+
 2. Node-RED
 
 
