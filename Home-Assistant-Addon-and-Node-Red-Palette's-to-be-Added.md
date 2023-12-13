@@ -1,12 +1,14 @@
 # Home Assistant
 * Addons (Make sure they are started and have start on boot enabled)
+
 **1. File editor**
 
    ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
 
-**2. Advanced SSH and Web Terminal 
+**2. Advanced SSH and Web Terminal**
 
-   ![Uploading image.png…]()
+   ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/17503304-8f82-4271-a09e-b30afaad7023)
+
 
 **3. Node-RED**
 
