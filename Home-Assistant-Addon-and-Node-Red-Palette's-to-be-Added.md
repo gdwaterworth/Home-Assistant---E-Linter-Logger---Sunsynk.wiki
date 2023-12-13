@@ -1,5 +1,5 @@
 # Home Assistant
-## * Addons (Make sure they are started and have start on boot enabled)
+## _**Addons (Make sure they are configured,started and have start on boot enabled)**_
 
 ### 1. File editor
 
