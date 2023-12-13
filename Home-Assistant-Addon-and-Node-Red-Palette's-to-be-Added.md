@@ -3,20 +3,23 @@
 
 **1. File editor**
 
-   ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/6f64a56c-d842-4fe4-9bb8-09334c264cbf)
 
 **2. Advanced SSH and Web Terminal**
 
-   ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/17503304-8f82-4271-a09e-b30afaad7023)
+Make sure you disable protection as per second image
+
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/17503304-8f82-4271-a09e-b30afaad7023)
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/27a49932-8e10-43af-a5de-5c4af9836ace)
 
 
 **3. Node-RED**
 
-   ![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
+![image](https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/assets/87119523/417e2776-83dd-49eb-95b8-12cefdaf4a3c)
 
 # HACS
 
-Configure and setup HACS as per 
+Configure and setup HACS as per the below using the web terminal
 
 https://hacs.xyz/
 
