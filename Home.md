@@ -14,7 +14,7 @@ https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/
 
 4. Add the following to secrets.yaml
 
-https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.0/Secret.yaml%20-%20Additional%20Entries.txt
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.0/Secrets.yaml%20-%20Additional%20Entries.txt
 
 5. Import the following flows into Node Red
 
