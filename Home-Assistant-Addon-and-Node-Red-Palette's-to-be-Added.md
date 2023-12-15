@@ -34,7 +34,13 @@ Add Integration
 
 # Integrations
 
-## 1. Node-Red Companion
+## 1. Front end Integration 
+
+Multiple Entity Row 
+
+https://github.com/benct/lovelace-multiple-entity-row
+
+## 2. Node-Red Companion
 
 https://github.com/zachowj/hass-node-red
 
