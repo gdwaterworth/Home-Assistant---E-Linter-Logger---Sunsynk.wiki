@@ -6,19 +6,19 @@ https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/wiki/
 
 2. Add the following configuration to configuration.yaml
 
-https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.3/Template%20-%20Sunsynk%20Gather.txt
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.4/Template%20-%20Sunsynk%20Gather.txt
 
 3. For Slipx card entities add the following to configuration.yaml
 
-https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.3/Template%20-%20Slipx%20Card.txt
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.4/Template%20-%20Slipx%20Card.txt
 
 4. Add the following to secrets.yaml
 
-https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.3/secrets.yaml%20-%20Additional%20Entries.txt
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.4/secrets.yaml%20-%20Additional%20Entries.txt
 
 5. Import the following flows into Node Red
 
-https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.3/JSON%20-%20Node%20Red%20-%20Flows%20Required.json
+https://github.com/gdwaterworth/Home-Assistant---E-Linter-Logger---Sunsynk/blob/Stable-Release/V2.4/JSON%20-%20Node%20Red%20-%20Flows%20Required.json
 
 6. Get a long life token and setup the global configuration nodes 
 
